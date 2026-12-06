@@ -41,7 +41,7 @@ export default function PlaylistForm({ isVisible }: PlaylistFormType) {
         Enlace de la Playlist:
         <input
           type='text'
-          className='bg-white m-2'
+          className='bg-white m-2 text-black'
           {...register('inputUrl', {
             required: { value: true, message: 'Este campo es requerido' },
           })}
@@ -52,7 +52,7 @@ export default function PlaylistForm({ isVisible }: PlaylistFormType) {
         Nombre para la Playlist:
         <input
           type='text'
-          className='bg-white m-2'
+          className='bg-white m-2 text-black'
           {...register('inputPlaylistName', { required: true })}
         />
       </label>

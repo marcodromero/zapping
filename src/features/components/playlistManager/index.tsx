@@ -30,7 +30,7 @@ export default function PlaylistManager() {
       ref={dialogRef}
     >
       <section className='flex justify-end'>
-        <CancelButton text='Cancelar' onClick={closePlaylistManager} />
+        <CancelButton text='Cerrar' onClick={closePlaylistManager} />
       </section>
       <PlaylistForm isVisible={isActive} />
       {alertStyle && (
